@@ -8,6 +8,8 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.projectile.ThrownPotion;
 import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.entity.player.Player;
@@ -51,6 +53,7 @@ public class ExplorerEntity extends Monster {
 		setNoAi(false);
 		setCustomName(Component.literal("explorer401"));
 		setCustomNameVisible(true);
+		this.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(Items.COMPASS));
 		this.moveControl = new FlyingMoveControl(this, 10, true);
 	}
 
@@ -99,7 +102,7 @@ public class ExplorerEntity extends Monster {
 					ExplorerEntity.this.doHurtTarget(livingentity);
 				} else {
 					double d0 = ExplorerEntity.this.distanceToSqr(livingentity);
-					if (d0 < 16) {
+					if (d0 < 32) {
 						Vec3 vec3d = livingentity.getEyePosition(1);
 						ExplorerEntity.this.moveControl.setWantedPosition(vec3d.x, vec3d.y, vec3d.z, 1);
 					}
@@ -231,7 +234,7 @@ public class ExplorerEntity extends Monster {
 		builder = builder.add(Attributes.MAX_HEALTH, 10);
 		builder = builder.add(Attributes.ARMOR, 0);
 		builder = builder.add(Attributes.ATTACK_DAMAGE, 2);
-		builder = builder.add(Attributes.FOLLOW_RANGE, 16);
+		builder = builder.add(Attributes.FOLLOW_RANGE, 50);
 		builder = builder.add(Attributes.FLYING_SPEED, 1);
 		return builder;
 	}
