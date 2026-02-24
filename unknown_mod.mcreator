@@ -1,0 +1,126 @@
+{
+  "mod_elements": [
+    {
+      "name": "Explorer",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explorer",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/unknown_mod/forge/biome_modifier/explorer_biome_modifier.json",
+          "src/main/java/net/mcreator/unknownmod/client/renderer/ExplorerRenderer.java",
+          "src/main/java/net/mcreator/unknownmod/entity/ExplorerEntity.java",
+          "src/main/resources/assets/unknown_mod/models/item/explorer_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Loginwarning",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "loginwarning",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/unknownmod/procedures/LoginwarningProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "invasion_timer",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "invasion_started",
+      "type": "logic",
+      "scope": "world",
+      "value": "false"
+    },
+    {
+      "name": "entity_alive",
+      "type": "logic",
+      "scope": "world",
+      "value": "false"
+    }
+  ],
+  "sound_elements": [
+    {
+      "name": "scream",
+      "files": [
+        "citadel_ambient_scream_loop1_wav_online_audio_converter_com"
+      ],
+      "category": "ambient",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.unknown_mod.explorer_spawn_egg": "Explorer Spawn Egg",
+      "entity.unknown_mod.explorer": "Explorer",
+      "subtitles.scream": ""
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/unknownmod/init/UnknownModModItems.java",
+      "src/main/java/net/mcreator/unknownmod/init/UnknownModModEntities.java",
+      "src/main/java/net/mcreator/unknownmod/init/UnknownModModEntityRenderers.java",
+      "src/main/java/net/mcreator/unknownmod/init/UnknownModModTabs.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/unknownmod/init/UnknownModModSounds.java",
+      "src/main/java/net/mcreator/unknownmod/network/UnknownModModVariables.java",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/java/net/mcreator/unknownmod/UnknownModMod.java",
+      "src/main/resources/assets/unknown_mod/sounds.json"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "unknown_mod",
+    "modName": "unknown_mod",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.unknownmod"
+  },
+  "mcreatorVersion": 202500345720
+}
